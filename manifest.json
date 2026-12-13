@@ -1,0 +1,17 @@
+{
+  "name": "Seongzeip",
+  "short_name": "Seongzeip",
+  "description": "Aplicação Seongzeip",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b4ef6",
+  "theme_color": "#0b4ef6",
+  "icons": [
+    {
+      "src": "8255.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
